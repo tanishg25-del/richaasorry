@@ -1,0 +1,98 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #89f7fe, #66a6ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    input {
+      padding: 10px;
+      width: 90%;
+      margin-top: 10px;
+    }
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      background: #ff6b6b;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #content {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PASSWORD BOX -->
+  <div class="box" id="login">
+    <h2>🔒 Enter the Secret</h2>
+    <input type="password" id="password" placeholder="Password">
+    <br>
+    <button onclick="checkPassword()">Unlock</button>
+    <p id="error" style="color:red;"></p>
+  </div>
+
+  <!-- HIDDEN CONTENT -->
+  <div class="box" id="content">
+ <h2>motakijii🥹❤️</h2>
+
+<p>
+Sun… mai har ek galti ke liye dil se maafi maangta hu 😔  
+haan haan, maanta hu galtiyaan hoti hain…  
+kyuki dimaag thoda kam hai naa 🤦‍♂️  
+but dil poora TERA hai 💙
+</p>
+
+<p>
+Mai tujhe bhottttt saaraa LOVEEEE karta hu 😤❤️  
+Tu mere liye hamesha zaroori thi, hai, aur rahegi.  
+Mai hamesha tere saath hu — bina condition, bina drama.
+</p>
+
+<p>
+Galtiyaan ho jaati hain…  
+mai koshish karunga aage se kam ho  
+but agar ho gayi toh…  
+samajh lena tera hi banda hu 😌
+</p>
+
+<p>
+Ab decision tere haath mein hai 😬  
+👉 mujhe maaf karegi?  
+ya  
+👉 thoda aur natak chalega? 😝
+</p>
+<script>
+  function checkPassword() {
+    const correctPassword = "forever"; // 🔑 CHANGE THIS
+    const input = document.getElementById("password").value;
+
+    if (input === correctPassword) {
+      document.getElementById("login").style.display = "none";
+      document.getElementById("content").style.display = "block";
+    } else {
+      document.getElementById("error").innerText = "Wrong password 💔";
+    }
+  }
+</script>
+
+</body>
+</html>
